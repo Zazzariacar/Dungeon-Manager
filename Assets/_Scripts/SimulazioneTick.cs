@@ -19,7 +19,7 @@ public class SimulazioneTick : MonoBehaviour
         {
 
             numeroTick +=1;
-            Debug.Log("numero tick: " + numeroTick);
+            
             tempoAccumulato -= durataTick;
         }
     }
