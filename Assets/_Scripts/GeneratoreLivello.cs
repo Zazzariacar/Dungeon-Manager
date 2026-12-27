@@ -4,6 +4,7 @@ public class GeneratoreLivello : MonoBehaviour
 {
     public Griglia Griglia;
     public GameObject Muro;
+    public GameObject Trappola;
 
     void Start()
     {
@@ -15,6 +16,7 @@ public class GeneratoreLivello : MonoBehaviour
                     GameObject muroIstanziato = Instantiate(Muro, spawn, Quaternion.identity);
                     muroIstanziato.transform.localScale = new Vector3(Griglia.dimensioneCella, Griglia.dimensioneCella, Griglia.dimensioneCella);
                     Griglia.ScriviCella(x, y, TipoCella.muro, muroIstanziato);
+                    Griglia.ScriviCella(7, 1, TipoCella.trappola, Trappola);
                 }
             }
         }

@@ -358,7 +358,7 @@ Transform:
   m_GameObject: {fileID: 470411633}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: -0.5, z: 0}
+  m_LocalPosition: {x: 31.1, y: -0.5, z: 39.8}
   m_LocalScale: {x: 10, y: 10, z: 10}
   m_ConstrainProportionsScale: 1
   m_Children: []
@@ -393,8 +393,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 310ca0815964bff4fb4fee82e1a737c5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Griglia
-  Altezza: 10
-  Larghezza: 10
+  Altezza: 50
+  Larghezza: 50
   dimensioneCella: 1
 --- !u!4 &1718747699
 Transform:
@@ -422,6 +422,8 @@ GameObject:
   - component: {fileID: 1807812194}
   - component: {fileID: 1807812193}
   - component: {fileID: 1807812195}
+  - component: {fileID: 1807812196}
+  - component: {fileID: 1807812197}
   m_Layer: 0
   m_Name: Manager
   m_TagString: Untagged
@@ -473,6 +475,37 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GeneratoreLivello
   Griglia: {fileID: 1718747698}
   Muro: {fileID: 4383898571988933009, guid: 1b7f4be05c2767e4c877239f508dbef0, type: 3}
+  Trappola: {fileID: 3340324087670483326, guid: 09b8d8a76ac97224ab7ab02baed169a6, type: 3}
+--- !u!114 &1807812196
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1807812192}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2019412d36ba1fa4ba5a200496512372, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SimulazioneTick
+  durataTick: 0.5
+  tempoAccumulato: 0
+  numeroTick: 0
+--- !u!114 &1807812197
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1807812192}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9f0b51167ecf05a4e831e4bfbca63ecc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Eroe
+  grigliaScript: {fileID: 1718747698}
+  simulazioneScripts: {fileID: 1807812196}
+  posizioneAttuale: {x: 0, y: 1}
 --- !u!1001 &1842919777
 PrefabInstance:
   m_ObjectHideFlags: 0
