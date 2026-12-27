@@ -11,21 +11,23 @@ public class Cella {
 
 public class Griglia : MonoBehaviour
 {
-  public int Altezza = 10;
-  public int Larghezza = 10;
+  public int Altezza;
+  public int Larghezza;
   public float dimensioneCella = 2f;
 
   Cella[,] celle;
 
-  public void Awake(){
-   
+  
+  public void Inizializzazione(int nuovaLarghezza, int nuovaAltezza){
+    Altezza = nuovaAltezza;
+    Larghezza = nuovaLarghezza;
     celle = new Cella[Larghezza,Altezza];
     for (int Colonna = 0; Colonna < Larghezza; Colonna++)
     {
        for(int Riga = 0; Riga < Altezza;Riga++){
         
         celle[Colonna,Riga] = new Cella();
-           Debug.Log("Cella creata in posizione: " + Riga + "," + Colonna);
+          // Debug.Log("Cella creata in posizione: " + Riga + "," + Colonna);
        
        } 
     }
